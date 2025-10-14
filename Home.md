@@ -10,7 +10,7 @@
 4. Anđela Milanović - backend
 5. Tin Keglević - frontend
 6. Lara Lovrinčević - frontend
-## Poveznica za GitHub projekta: [[text](url)](https://github.com/KristijanGas/PadelSync)
+## Poveznica za GitHub projekta: [[github page](https://github.com/KristijanGas/PadelSync)]
 ## Upute za korištenje
 ---dovršiti!---
 ## Izvorni kod aplikacije
