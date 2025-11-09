@@ -14,7 +14,7 @@
   - projektiranje baze podataka
     - rasprava o potrebnim tablicama i atributima
     - razrada sheme baze podataka
-    - dogovor za korištenje sqlite
+    - dogovoreno korištenje sqlite
 
 <b>3. sastanak</b>
 - <i>Datum:</i>  10. listopada 2025.
