@@ -1,4 +1,4 @@
-## Pokretanje na lokalnom računalu
+## Lokalno pokretanje aplikacije
 
 ### 0. potrebni programi:
 * git
@@ -20,7 +20,7 @@
 `$ cd .. # povratak u direktorij PadelSync`
 
 
-
+### 3. u direktorij PadelSync potrebno je staviti .env datoteku s odgovarajućim sadržajem
 
 
 
@@ -36,4 +36,4 @@
 
 `$ npm start`
 
-### 5. aplikacija je sada pokrenuta na `https://localhost:3000`
+### 5. aplikacija je pokrenuta na `https://localhost:3000`
