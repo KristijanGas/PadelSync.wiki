@@ -1,4 +1,4 @@
-## Lokalno pokretanje aplikacije
+## Lokalna instalacija i pokretanje aplikacije
 
 ### 0. potrebni programi:
 * git
