@@ -63,29 +63,29 @@
 aktivnosti|K. Gašpar|V. Ljubotina|A. Mikulić|A. Milanović|T. Keglević|L. Lovrinčević
 --|--|--|--|--|--|--
 Upravljanje projektom|40|0|0|0|0|0
+Baza podataka|6|6|0|0|0|0
+izrada aplikacije|160|0|0|0|0|0
+izrada prezentacije|5|0|0|0|0|0
+izrada baze podataka|7|7|0|0|0|0
 Opis projektnog zadatka|2|2|0|0|0|0
+spajanje s bazom podataka|10|0|0|0|0|0
+Ispitivanje programskog rješenja|20|0|0|0|0|0
 Funkcionalni zahtjevi|2|1|0|0|0|0	
 Dijagram obrazaca|0|4|0|0|0|0
 Sekvencijski dijagrami|0|3|0|0|0|0
 Opis ostalih zahtjeva|0|1|0|0|0|0
 Opis projekta|0|2|0|0|0|0
 Arhitektura i dizajn sustava|0|0|0|0|0|0
-Baza podataka|6|6|0|0|0|0
 opis baze podataka|0|2|0|0|0|0
 Dijagram razreda|0|2|0|0|0|0
 Dijagram stanja|0|2|0|0|0|0
 Dijagram aktivnosti|0|2|0|0|0|0
 Dijagram komponenti|0|2|0|0|0|0
 Korištene tehnologije i alati|0|0|0|0|0|0
-Ispitivanje programskog rješenja|20|0|0|0|0|0
 Dijagram razmještaja|0|2|0|0|0|0
 Upute za puštanje u pogon|0|0|0|0|0|0
 Dnevnik sastajanja|0|2|0|0|0|0
 Zaključak i budući rad|0|1|0|0|0|0
 Popis literature|0|1|0|0|0|0
-izrada aplikacije|160|0|0|0|0|0
-izrada baze podataka|7|7|0|0|0|0
-spajanje s bazom podataka|10|0|0|0|0|0
 dokumentiranje plana projekta i uključenosti|0|2|0|0|0|0
 dokumentacija specifikacije obrazaca uporabe|0|4|0|0|0|0
-izrada prezentacije|5|0|0|0|0|0
