@@ -3,7 +3,7 @@
 - <i>Datum:</i>  7. listopada 2025.
 - <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević, Lara Lovrinčević
 - <i>Teme sastanka:</i>
-  - raspodijela uloga među članovima tima
+  - raspodjela uloga među članovima tima
   - stvaranje WhatsApp grupe za lakšu komunikaciju oko projekta
   - stvoren GitHub repozitorij za projekt
 
@@ -14,7 +14,7 @@
   - projektiranje baze podataka
     - rasprava o potrebnim tablicama i atributima
     - razrada sheme baze podataka
-    - dogovoreno korištenje sqlite
+    - dogovoreno korištenje SQLite
 
 <b>3. sastanak</b>
 - <i>Datum:</i>  10. listopada 2025.
@@ -53,9 +53,9 @@
 - <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević
 - <i>Teme sastanka:</i>
   - postavljanje aplikacije na poslužitelj
-  - rasprava o korišenju unit testova
+  - rasprava o korištenju unit testova
   - rasprava o korištenju radnog okvira React i kalendaru
-  - dogovor oko daljneg rada na projektu
+  - dogovor oko daljnjeg rada na projektu
 
 <b>8. sastanak</b>
 - <i>Datum:</i>  9. prosinca 2025.
@@ -65,10 +65,10 @@
   - pregled rezultata prvog ocjenjivanja
 
 <b>9. sastanak</b>
-- <i>Datum:</i>  2. siječnja 2026.
+- <i>Datum:</i>  4. siječnja 2026.
 - <i>Prisustvovali:</i>  Kristijan Gašpar, Antonio Mikulić, Anđela Milanović
 - <i>Teme sastanka:</i>
-  - završavanje implementacije rezervacija
+  - implementacija plaćanja putem aplikacije
   - povezivanje kalendara s aplikacijom
 
 
@@ -76,7 +76,7 @@
 - <i>Datum:</i>  13. siječnja 2026.
 - <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević, Lara Lovrinčević
 - <i>Teme sastanka:</i>
-  - završavanje implementacije plaćanja
+  - završavanje implementacije rezervacija
   - plan za završetak projekta
 
 <b>11. sastanak</b>
@@ -101,14 +101,19 @@ Izrada baze podataka|14.10.2025.|V. Ljubotina, K. Gašpar|Odrađeno
 Dijagrami obrazaca uporabe|22.10.2025.|V. Ljubotina|Odrađeno
 Uređivanje korisničkih podataka|25.10.2025.|Backend|Odrađeno
 Izrada početne stranice|25.10.2025.|Frontend|Odrađeno
-Implementacija prijava i registracija|10.11.2025.|Backend|Odrađeno
+Pretraga terena i korisnika|28.10.2025.|Backend|Odrađeno
+Implementacija prijava i registracija|1.11.2025.|Backend|Odrađeno
+Definiranje termina i terena|5.11.2025.|Backend|Odrađeno
 Deploy aplikacije|13.11.2025.|Tin Keglević|Odrađeno
-Implementacija kalendara s terminima|31.12.2025.|A. Mikulić|Odrađeno
-Implementacija sustava rezervacija|5.1.2026.|Backend|Odrađeno
+Implementacija kalendara s terminima|5.1.2026.|A. Mikulić|Odrađeno
 Implementacija sustava plaćanja|10.1.2026.|A. Milanović|Odrađeno
 Testiranje alfa verzije aplikacije|11.1.2026.|Cijeli tim|Odrađeno
 Izrada preostalih dijagrama|12.1.2026.|V. Ljubotina|Odrađeno
+Implementacija sustava rezervacija|15.1.2026.|Backend|Odrađeno
+Implementacija sustava obavijesti|18.1.2026.|Backend|Odrađeno
+Dovršavanje izgleda aplikacije|20.1.2026.|L. Lovrinčević|Odrađeno
 Izrada prezentacije|22.1.2026|K. Gašpar|Odrađeno
+Testiranje finalne verzije|22.1.2026.|Cijeli tim|Odrađeno
 
 # Tablica aktivnosti
 aktivnosti|K. Gašpar|V. Ljubotina|A. Mikulić|A. Milanović|T. Keglević|L. Lovrinčević
