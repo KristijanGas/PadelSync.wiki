@@ -32,7 +32,6 @@
   - dogovor oko implementacije kalendara
   - savjetovanje s asistentom
 
-
 <b>5. sastanak</b>
 - <i>Datum:</i>  14. listopada 2025. 16:00
 - <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević, Lara Lovrinčević
@@ -49,7 +48,6 @@
     - modeliranje i dokumentiranje funkcijskih i nefunkcijskih zahtjeva
     - osnovne funkcionalnosti aplikacije
 
-
 <b>7. sastanak</b>
 - <i>Datum:</i>  4. studenog 2025.
 - <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević
@@ -58,6 +56,43 @@
   - rasprava o korišenju unit testova
   - rasprava o korištenju radnog okvira React i kalendaru
   - dogovor oko daljneg rada na projektu
+
+<b>8. sastanak</b>
+- <i>Datum:</i>  9. prosinca 2025.
+- <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević, Lara Lovrinčević
+- <i>Teme sastanka:</i>
+  - plan za drugi ciklus
+  - pregled rezultata prvog ocjenjivanja
+
+<b>9. sastanak</b>
+- <i>Datum:</i>  2. siječnja 2026.
+- <i>Prisustvovali:</i>  Kristijan Gašpar, Antonio Mikulić, Anđela Milanović
+- <i>Teme sastanka:</i>
+  - završavanje implementacije rezervacija
+  - povezivanje kalendara s aplikacijom
+
+
+<b>10. sastanak</b>
+- <i>Datum:</i>  13. siječnja 2026.
+- <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević, Lara Lovrinčević
+- <i>Teme sastanka:</i>
+  - završavanje implementacije plaćanja
+  - plan za završetak projekta
+
+<b>11. sastanak</b>
+- <i>Datum:</i>  19. siječnja 2026.
+- <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina, Antonio Mikulić, Anđela Milanović, Tin Keglević, Lara Lovrinčević
+- <i>Teme sastanka:</i>
+  - završavanje projekta
+
+<b>12. sastanak</b>
+- <i>Datum:</i>  20. siječnja 2026.
+- <i>Prisustvovali:</i>  Kristijan Gašpar, Vito Ljubotina
+- <i>Teme sastanka:</i>
+  - plan za prezentaciju
+  - završavanje projekta
+
+
 
 # Tablica aktivnosti
 aktivnosti|K. Gašpar|V. Ljubotina|A. Mikulić|A. Milanović|T. Keglević|L. Lovrinčević
