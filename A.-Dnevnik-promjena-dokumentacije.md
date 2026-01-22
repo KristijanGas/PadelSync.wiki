@@ -22,3 +22,4 @@ Rev. | Opis promjene/dodatka | Autori | Datum
 6.2|Dokumentiranje testiranja |Kristijan Gašpar |18.1.2026.
 9.1|Zaključak i budući rad |Vito Ljubotina |21.1.2026.
 7.1|Opis korištenih tehnologija i alata|Vito Ljubotina|22.1.2026.
+9.2|Proširen zaključak|Vito Ljubotina|22.1.2026.
