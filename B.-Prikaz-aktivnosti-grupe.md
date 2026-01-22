@@ -64,12 +64,12 @@ aktivnosti|K. Gašpar|V. Ljubotina|A. Mikulić|A. Milanović|T. Keglević|L. Lov
 --|--|--|--|--|--|--
 Upravljanje projektom|40|0|0|0|0|0
 Baza podataka|6|6|0|0|0|0
-izrada aplikacije|160|0|0|0|0|0
+izrada aplikacije|160|0|0|200|0|0
 izrada prezentacije|5|0|0|0|0|0
 izrada baze podataka|7|7|0|0|0|0
 Opis projektnog zadatka|2|2|0|0|0|0
 spajanje s bazom podataka|10|0|0|0|0|0
-Ispitivanje programskog rješenja|20|0|0|0|0|0
+Ispitivanje programskog rješenja|20|0|0|1|0|0
 Funkcionalni zahtjevi|2|1|0|0|0|0	
 Dijagram obrazaca|0|4|0|0|0|0
 Sekvencijski dijagrami|0|3|0|0|0|0
