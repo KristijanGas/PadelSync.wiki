@@ -92,7 +92,23 @@
   - plan za prezentaciju
   - završavanje projekta
 
+# Plan rada
 
+Zadatak|Rok|Zaduženi|Status
+--|--|--|--
+Funkcionalni zahtjevi|14.10.2025.|Cijeli tim|Odrađeno
+Izrada baze podataka|14.10.2025.|V. Ljubotina, K. Gašpar|Odrađeno
+Dijagrami obrazaca uporabe|22.10.2025.|V. Ljubotina|Odrađeno
+Uređivanje korisničkih podataka|25.10.2025.|Backend|Odrađeno
+Izrada početne stranice|25.10.2025.|Frontend|Odrađeno
+Implementacija prijava i registracija|10.11.2025.|Backend|Odrađeno
+Deploy aplikacije|13.11.2025.|Tin Keglević|Odrađeno
+Implementacija kalendara s terminima|31.12.2025.|A. Mikulić|Odrađeno
+Implementacija sustava rezervacija|5.1.2026.|Backend|Odrađeno
+Implementacija sustava plaćanja|10.1.2026.|A. Milanović|Odrađeno
+Testiranje alfa verzije aplikacije|11.1.2026.|Cijeli tim|Odrađeno
+Izrada preostalih dijagrama|12.1.2026.|V. Ljubotina|Odrađeno
+Izrada prezentacije|22.1.2026|K. Gašpar|Odrađeno
 
 # Tablica aktivnosti
 aktivnosti|K. Gašpar|V. Ljubotina|A. Mikulić|A. Milanović|T. Keglević|L. Lovrinčević
