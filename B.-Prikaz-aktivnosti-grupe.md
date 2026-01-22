@@ -120,7 +120,7 @@ aktivnosti|K. Gašpar|V. Ljubotina|A. Mikulić|A. Milanović|T. Keglević|L. Lov
 --|--|--|--|--|--|--
 Upravljanje projektom|40|0|0|0|0|0
 Baza podataka|6|6|0|0|0|0
-Upute za puštanje u pogon|0|0|0|0|60|0
+Puštanje u pogon|0|0|0|0|60|0
 izrada aplikacije|160|0|120|200|50|110
 izrada prezentacije|5|0|0|0|0|0
 izrada baze podataka|7|7|0|0|0|0
