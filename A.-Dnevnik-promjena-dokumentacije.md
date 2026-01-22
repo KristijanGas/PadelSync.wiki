@@ -1,6 +1,6 @@
 Rev. | Opis promjene/dodatka | Autori | Datum
 -- | -- | -- | --
-0.1|Po;etna stranica|Kristijan Gašpar|14.10.2025.
+0.1|Početna stranica|Kristijan Gašpar|14.10.2025.
 2.1|Dodani funkcionalni zahtjevi|Kristijan Gašpar|14.10.2025.
 1.1|Opis projektnog zadatka |Vito Ljubotina|9.11.2025.
 3.1|Tablica obrazaca uporabe |Vito Ljubotina |9.11.2025.
